@@ -2,6 +2,10 @@
 
 [简体中文](README.md) · **English**　|　Windows 10 / 11 · x64 · v0.3.0
 
+> **A note from the author** (translated from Chinese) · [1228934866@qq.com](mailto:1228934866@qq.com)
+>
+> If you have any questions, email me. All the features are implemented, so you can [download the app and try it yourself](https://github.com/BIG636/ai-roundtable/releases/download/v0.3.0/AI-Roundtable-Setup-0.3.0-x64.exe). I'll update it when I think of features I want to add or find issues to fix. AI wrote the rest of this description. I haven't read it.
+
 **Bring Codex, your Kimi web subscription and OpenAI-compatible models into one conversation.** Ask one participant for a plan, another to challenge it and a third to check the result. Step in at any point and the next speaker picks up where you left off.
 
 **[Download for Windows x64](https://github.com/BIG636/ai-roundtable/releases/download/v0.3.0/AI-Roundtable-Setup-0.3.0-x64.exe)** · [Release notes](https://github.com/BIG636/ai-roundtable/releases/tag/v0.3.0) · [SHA-256 checksum](https://github.com/BIG636/ai-roundtable/releases/download/v0.3.0/AI-Roundtable-Setup-0.3.0-x64.exe.sha256)

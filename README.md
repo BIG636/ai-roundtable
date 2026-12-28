@@ -2,6 +2,10 @@
 
 **简体中文** · [English](README.en.md)　|　Windows 10 / 11 · x64 · v0.3.0
 
+> **作者本人声明**　·　[1228934866@qq.com](mailto:1228934866@qq.com)
+>
+> 有问题可以联系我。软件功能都已经实现了，自己[下载试用](https://github.com/BIG636/ai-roundtable/releases/download/v0.3.0/AI-Roundtable-Setup-0.3.0-x64.exe)即可。我发现想做的新功能或者问题会更新。剩下内容介绍都是 AI 写的，我没看。
+
 **把 Codex、已登录的 Kimi 网页版和 API 模型请到同一张桌上。** 让一个模型提方案，另一个找漏洞，再让第三个按你的要求检查结果。你随时可以插话，所有成员接着同一份讨论记录往下说。
 
 *Bring Codex, your Kimi web subscription and OpenAI-compatible models into one discussion on Windows. [Read the English guide →](README.en.md)*
