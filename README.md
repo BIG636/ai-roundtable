@@ -1,8 +1,12 @@
 # AI 圆桌 · AI Roundtable
 
-**Windows 本地应用　·　v0.3.0　·　项目展示**
+**Windows 10 / 11 · 64 位 · v0.3.0 预览版**
 
 让多个 AI 围绕同一份记录轮流讨论。你可以指定下一位发言者，也可以设置发言顺序、讨论目标和停止条件。讨论中途出现新信息，直接发言就能暂停当前任务，补充条件后再继续。
+
+**[下载 Windows x64 安装包（约 202 MiB）](https://github.com/BIG636/ai-roundtable/releases/download/v0.3.0/AI-Roundtable-Setup-0.3.0-x64.exe)**　·　[发行说明](https://github.com/BIG636/ai-roundtable/releases/tag/v0.3.0)　·　[SHA-256 校验文件](https://github.com/BIG636/ai-roundtable/releases/download/v0.3.0/AI-Roundtable-Setup-0.3.0-x64.exe.sha256)
+
+此预览版未做数字签名，Windows 可能提示发布者未知。安装后按首次使用向导配置自己的账号或 API 密钥。使用在线模型可能产生费用。
 
 ## 一场讨论如何改变方案
 
@@ -42,4 +46,4 @@
 
 在隔离数据目录中，通过浏览器和模拟模型回复验证了双席两轮调度、用户插话与继续、按目标结束、切换并恢复历史讨论、重启保留记录以及两种格式的导出。未使用真实账号验证外部模型或网页连接。
 
-本仓库只展示产品能力和操作界面，不包含源代码、安装包或用户数据。
+安装包在 Releases 中单独提供。GitHub 自动生成的源码压缩包仅包含本页说明和演示截图。
